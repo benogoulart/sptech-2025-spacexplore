@@ -1,114 +1,56 @@
-<h1 align="center">SpaceXplore 🚀</h1>
+<p align="center">
+  <strong>sptech-2025-spacexplore</strong>
+</p>
 
-<div align="center">
-  <strong>🌌 Um projeto educativo sobre Astronomia para todos os públicos! 🪐</strong>
-</div>
-<div align="center">
-  Feito com HTML, CSS, JavaScript, Chart.js, WebDataViz e muito mais!
-</div>
+<p align="center">
+  <sub>SpaceXplore - projeto de Pesquisa e Inovacao (SPTech, 2025).</sub>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-JavaScript-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js/JavaScript">
+  <img src="https://img.shields.io/badge/Ano-2025-1F6FEB?style=flat" alt="Ano: 2025">
+  <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
+</p>
 
-## 🌟 Sobre o Projeto
-
-O **SpaceXplore** é um projeto voltado para pessoas de **todas as idades**, desde entusiastas apaixonados por astronomia até **iniciantes curiosos** que desejam aprender mais sobre o universo de forma interativa e educativa.
-
-Neste site, você poderá:
-
-- Explorar curiosidades sobre os planetas do sistema solar;
-- Visualizar dados astronômicos com gráficos interativos usando Chart.js e WebDataViz;
-- Cadastrar-se para receber uma **newsletter** com as últimas descobertas e novidades do mundo da astronomia.
-
-O banco de dados está hospedado em uma máquina virtual com **MySQL Server**, simulando um ambiente de nuvem realista para o projeto.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- HTML, CSS e JavaScript
-- Chart.js
-- WebDataViz
-- JSON
-- MySQL Server (em VM simulando nuvem)
+<p align="center">
+  <a href="#sobre">Sobre</a> •
+  <a href="#tecnologias">Tecnologias</a> •
+  <a href="#como-executar">Como executar</a> •
+  <a href="#estrutura">Estrutura</a> •
+  <a href="#contexto">Contexto</a>
+</p>
 
 ---
 
-## 📋 Pré-requisitos
+## Sobre
 
-Antes de começar, você precisa ter instalado:
+Projeto web (SpaceXplore) desenvolvido na disciplina de Pesquisa e Inovacao, com Node.js + Web Data Viz.
 
-- Node.js
-- npm
+## Tecnologias
 
----
+| Tecnologia | Detalhe |
+|---|---|
+| Node.js/JavaScript | Linguagem/stack principal |
+| SPTech - Pesquisa e Inovacao | Instituição / disciplina |
+| 2025 | Ano |
 
-## 🚀 Passo a passo para rodar localmente
-
-1️⃣ **Clone o repositório**
+## Como executar
 
 ```bash
-git clone https://github.com/Beno-Goulart/spacexplore.git
+npm install && configure o .env && npm start
 ```
 
-2️⃣ **Acesse o diretório do projeto**
+## Estrutura
 
-```bash
-cd spacexplore
-```
+Aplicacao Node.js (app.js) com `public/`, `src/` e scripts de BD.
 
-3️⃣ **Instale as dependências**
+## Contexto
 
-```bash
-npm install
-```
+- **Instituição:** SPTech - Pesquisa e Inovacao
+- **Ano:** 2025
+- **Tipo:** Projeto escolar / exercício
+- **Repositório original:** `SpaceXplore`
 
-4️⃣ **Inicie a aplicação**
+## Licença
 
-```bash
-npm start
-```
-
-5️⃣ **Acesse no navegador**
-
-Abra o navegador em:
-
-```bash
-http://localhost:3000
-```
-
----
-
-## 💡 Recursos adicionais
-
-- [🎨 Figma do Projeto](https://www.figma.com/design/iflAAZtPgO1LJ3ybfV7eXs/Astronomia?node-id=0-1&t=pdIim49ZsKkaMDVc-1)
-- [🧩 Wireframe (Miro)](https://miro.com/app/board/uXjVKEfg6zU=/)
-- [📄 Documentação Técnica (Scrum, Sprints, Requisitos)](https://bandteccom-my.sharepoint.com/:w:/r/personal/beno_campos_sptech_school/_layouts/15/Doc.aspx?sourcedoc=%7B8594DC10-CF25-4176-97C6-1FF51C8D7A59%7D&file=Documenta%C3%A7%C3%A3o%20Astronomica.docx&action=default&mobileredirect=true&DefaultItemOpen=1)
-- [✅ Trello – Quadro de Tarefas](https://trello.com/b/Ok6wC5A9/astronomia)
-
----
-
-## 👨‍🚀 Contribuições
-
-Ainda não estamos recebendo contribuições externas neste momento. Em breve será possível participar!
-
----
-
-## 📫 Contato
-
-- Email: [beno.campos@sptech.school](mailto:beno.campos@sptech.school)
-- GitHub: [@Beno-Goulart](https://github.com/Beno-Goulart)
-- LinkedIn: [Beno Goulart Campos](https://www.linkedin.com/in/benogoulart/)
-
----
-
-## 📌 Observações
-
-- **Licença**: Ainda não definida.
-
-- **Deploy**: No momento, o projeto não está disponível em ambiente de produção.
-
----
-
-<div align="center">
-  Feito por Beno Goulart Campos – 2025
-</div>
+Este repositório está sob a licença [MIT](LICENSE).
